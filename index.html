@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - NoGoBad</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --green: #00A896;
+            --green-light: #E8F9F7;
+            --green-dark: #005048;
+            --text: #1a2120;
+            --text-muted: #4a5756;
+            --border: #c5d1d0;
+            --bg: #f9fdfc;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 100%);
+            color: white;
+            padding: 60px 24px 48px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -20%;
+            width: 140%;
+            height: 200%;
+            background: radial-gradient(ellipse at 60% 40%, rgba(255,255,255,0.08) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .app-icon {
+            width: 72px;
+            height: 72px;
+            background: rgba(255,255,255,0.15);
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 32px;
+        }
+
+        header h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(28px, 5vw, 42px);
+            font-weight: 400;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        header .subtitle {
+            font-size: 15px;
+            opacity: 0.8;
+            font-weight: 300;
+        }
+
+        header .meta {
+            margin-top: 24px;
+            display: inline-flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        header .badge {
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.25);
+            border-radius: 100px;
+            padding: 4px 14px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        /* CONTAINER */
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 80px;
+        }
+
+        /* TL;DR */
+        .tldr {
+            background: var(--green-light);
+            border-left: 4px solid var(--green);
+            border-radius: 0 12px 12px 0;
+            padding: 20px 24px;
+            margin-bottom: 48px;
+        }
+
+        .tldr strong {
+            display: block;
+            color: var(--green-dark);
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 8px;
+        }
+
+        .tldr p {
+            color: var(--green-dark);
+            font-size: 15px;
+        }
+
+        /* SECTIONS */
+        .section {
+            margin-bottom: 48px;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-num {
+            width: 32px;
+            height: 32px;
+            background: var(--green);
+            color: white;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .section h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 22px;
+            font-weight: 400;
+            color: var(--text);
+        }
+
+        .section p {
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+
+        .section p:last-child { margin-bottom: 0; }
+
+        /* CARDS */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px;
+        }
+
+        .card .card-icon {
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .card h4 {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 4px;
+            color: var(--text);
+        }
+
+        .card p {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        /* LIST */
+        ul.clean {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        ul.clean li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 15px;
+            color: var(--text-muted);
+        }
+
+        ul.clean li .dot {
+            width: 6px;
+            height: 6px;
+            background: var(--green);
+            border-radius: 50%;
+            flex-shrink: 0;
+            margin-top: 8px;
+        }
+
+        /* NO LIST */
+        ul.no-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        ul.no-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 15px;
+            color: var(--text-muted);
+        }
+
+        ul.no-list li::before {
+            content: '✗';
+            color: #e53935;
+            font-weight: 700;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        /* THIRD PARTY TABLE */
+        .service-block {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            margin-top: 16px;
+        }
+
+        .service-block + .service-block { margin-top: 12px; }
+
+        .service-header {
+            background: var(--green-light);
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .service-header .icon { font-size: 20px; }
+
+        .service-header h4 {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--green-dark);
+        }
+
+        .service-body {
+            padding: 14px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .service-row {
+            display: flex;
+            gap: 8px;
+            font-size: 14px;
+        }
+
+        .service-row .label {
+            font-weight: 600;
+            color: var(--text);
+            min-width: 110px;
+            flex-shrink: 0;
+        }
+
+        .service-row .value {
+            color: var(--text-muted);
+        }
+
+        .service-row .value a {
+            color: var(--green);
+            text-decoration: none;
+        }
+
+        .service-row .value a:hover { text-decoration: underline; }
+
+        /* WARNING BOX */
+        .warning {
+            background: #fff8e1;
+            border: 1px solid #ffe082;
+            border-radius: 10px;
+            padding: 14px 16px;
+            font-size: 14px;
+            color: #6d4c00;
+            margin-top: 12px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--green-dark);
+            color: rgba(255,255,255,0.7);
+            text-align: center;
+            padding: 32px 24px;
+            font-size: 13px;
+        }
+
+        footer a { color: rgba(255,255,255,0.9); }
+
+        /* CONTACT */
+        .contact-box {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 15px;
+            color: var(--text-muted);
+        }
+
+        .contact-item a { color: var(--green); text-decoration: none; }
+        .tldr a, .section p a, ul.clean li a { color: var(--green); }
+        .section h3 { font-size: 17px; margin: 24px 0 8px; }
+        ul.clean + p { margin-top: 14px; }
+
+        @media (max-width: 480px) {
+            .card-grid { grid-template-columns: 1fr; }
+            .service-row { flex-direction: column; gap: 2px; }
+            .service-row .label { min-width: auto; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="app-icon">🚦</div>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">NoGoBad – Scadenze e Spesa · di G.R.</p>
+    <div class="meta">
+        <span class="badge">📅 Aggiornata: 3 dicembre 2026</span>
+        <span class="badge">📱 App versione 1.3.0 e successive</span>
+        <span class="badge">🇪🇺 GDPR</span>
+        <span class="badge"><a href="#en" style="color:inherit;text-decoration:none">🇬🇧 English below</a></span>
+    </div>
+</header>
+
+<div class="container">
+
+    <div class="tldr">
+        <strong>🔒 In sintesi</strong>
+        <p><b>NoGoBad</b> (in precedenza “Expiry Tracker”) è un'app sviluppata da <b>G.R.</b>, sviluppatore indipendente in Italia. I tuoi prodotti e le tue preferenze restano sul tuo telefono e l'app si usa senza account. Solo se scegli la <b>Famiglia</b> (dalla versione 1.5) accedi con Google e dispensa, lista della spesa e storico condivisi vengono salvati su Google Firebase, in Europa; puoi <a href="#elimina-account">eliminare l'account</a> in qualsiasi momento. Usiamo Google AdMob per gli annunci, Google Analytics for Firebase per statistiche anonime d'uso (entrambi con consenso per gli utenti europei) e Google Play per gli acquisti.</p>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">1</div>
+            <h2>Chi siamo</h2>
+        </div>
+        <p>Questa informativa riguarda l'app Android <b>NoGoBad – Scadenze e Spesa</b> (ID applicazione <code>com.youraccount.expirytracker</code>), disponibile su Google Play: <a href="https://play.google.com/store/apps/details?id=com.youraccount.expirytracker" target="_blank">NoGoBad – Scadenze e Spesa</a>. L'app in precedenza si chiamava “Expiry Tracker”.</p>
+        <ul class="clean">
+            <li><span class="dot"></span><span><b>Sviluppatore e titolare del trattamento:</b> G.R., sviluppatore indipendente — Italia</span></li>
+            <li><span class="dot"></span><span><b>Contatto:</b> <a href="mailto:grino346@gmail.com">grino346@gmail.com</a></span></li>
+        </ul>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">2</div>
+            <h2>Dati raccolti e dove restano</h2>
+        </div>
+        <p>NoGoBad è progettata con la privacy come priorità. Se non usi la Famiglia, tutti i dati qui sotto sono salvati <b>solo sul tuo dispositivo</b> e non vengono mai inviati a server dello sviluppatore.</p>
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-icon">📦</div>
+                <h4>Prodotti</h4>
+                <p>Nomi, date di scadenza, categorie, note e immagini dei prodotti</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🛒</div>
+                <h4>Lista della spesa</h4>
+                <p>Le voci che aggiungi alla lista</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">💚</div>
+                <h4>Statistiche e traguardi</h4>
+                <p>Prodotti consumati o buttati, ricette cucinate, traguardi raggiunti</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">⚙️</div>
+                <h4>Preferenze</h4>
+                <p>Lingua, tema, giorni e orario delle notifiche</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h4>Contatori</h4>
+                <p>Scansioni giornaliere (per il limite gratuito) e date lette con la fotocamera</p>
+            </div>
+        </div>
+        <h3>Se usi la Famiglia (facoltativa, dalla versione 1.5)</h3>
+        <p>Per condividere dispensa e spesa con i familiari accedi con il tuo account Google. In quel caso vengono salvati su Google Firebase (server in Europa):</p>
+        <ul class="clean">
+            <li><span class="dot"></span><span><b>Account:</b> indirizzo email, nome e foto del profilo Google e un identificativo dell'account (Firebase Authentication)</span></li>
+            <li><span class="dot"></span><span><b>Famiglia:</b> nome della famiglia, identificativi dei membri, stato dell'abbonamento Premium Famiglia e codici di invito (validi 48 ore)</span></li>
+            <li><span class="dot"></span><span><b>Dati condivisi:</b> prodotti (nome, scadenza, categoria, note, link all'immagine), lista della spesa con il <b>nome</b> di chi ha aggiunto ogni voce, storico dei prodotti consumati o buttati</span></li>
+        </ul>
+        <p>Questi dati li vedono solo i membri della tua famiglia. Le foto del profilo e le email non vengono mostrate agli altri membri: vedono solo il tuo nome accanto alle voci della spesa che aggiungi.</p>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">3</div>
+            <h2>Permessi richiesti</h2>
+        </div>
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-icon">📸</div>
+                <h4>Fotocamera</h4>
+                <p>Per scansionare i codici a barre e leggere la data di scadenza stampata sulla confezione. Le immagini vengono analizzate sul dispositivo e non vengono salvate né inviate.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🔔</div>
+                <h4>Notifiche</h4>
+                <p>Per i promemoria sulle scadenze, generati localmente.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">⏰</div>
+                <h4>Allarmi precisi</h4>
+                <p>Per inviare le notifiche all'orario che scegli.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🌐</div>
+                <h4>Internet</h4>
+                <p>Per cercare il nome del prodotto dal codice a barre, per gli annunci, per gli acquisti in-app e, se la usi, per sincronizzare la Famiglia.</p>
+            </div>
+        </div>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">4</div>
+            <h2>Servizi di terze parti</h2>
+        </div>
+        <p>L'app usa i seguenti servizi esterni. Ciascuno ha la propria informativa sulla privacy.</p>
+        <div class="service-block">
+            <div class="service-header">
+                <span class="icon">🛒</span>
+                <h4>Open Food Facts</h4>
+            </div>
+            <div class="service-body">
+                <div class="service-row">
+                    <span class="label">Scopo</span>
+                    <span class="value">Trovare nome e immagine del prodotto dal codice a barre</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Dati inviati</span>
+                    <span class="value">Solo il codice a barre (es. “8001505005707”)</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Privacy policy</span>
+                    <span class="value"><a href="https://world.openfoodfacts.org/privacy" target="_blank">world.openfoodfacts.org/privacy</a></span>
+                </div>
+            </div>
+        </div>
+        <div class="service-block">
+            <div class="service-header">
+                <span class="icon">🏷️</span>
+                <h4>OpenGTIN Database</h4>
+            </div>
+            <div class="service-body">
+                <div class="service-row">
+                    <span class="label">Scopo</span>
+                    <span class="value">Fonte alternativa per il nome del prodotto</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Dati inviati</span>
+                    <span class="value">Solo il codice a barre</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Sito</span>
+                    <span class="value"><a href="https://opengtindb.org" target="_blank">opengtindb.org</a></span>
+                </div>
+            </div>
+        </div>
+        <div class="service-block">
+            <div class="service-header">
+                <span class="icon">🔤</span>
+                <h4>Google ML Kit (Google Play Services)</h4>
+            </div>
+            <div class="service-body">
+                <div class="service-row">
+                    <span class="label">Scopo</span>
+                    <span class="value">Leggere codici a barre e date di scadenza dalle immagini della fotocamera</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Dati</span>
+                    <span class="value">Le immagini sono elaborate sul dispositivo e non lasciano il telefono. Google può ricevere dati tecnici e diagnostici sull'uso della libreria e scarica il modello di riconoscimento del testo tramite Google Play Services</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Privacy policy</span>
+                    <span class="value"><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></span>
+                </div>
+            </div>
+        </div>
+        <div class="service-block">
+            <div class="service-header">
+                <span class="icon">📣</span>
+                <h4>Google AdMob</h4>
+            </div>
+            <div class="service-body">
+                <div class="service-row">
+                    <span class="label">Scopo</span>
+                    <span class="value">Mostrare annunci agli utenti con il piano gratuito</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Dati raccolti</span>
+                    <span class="value">ID pubblicità del dispositivo, indirizzo IP e dati di interazione con gli annunci, secondo il consenso espresso</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Consenso</span>
+                    <span class="value">Per gli utenti di SEE, Regno Unito e Svizzera viene chiesto il consenso (Google UMP) al primo avvio; puoi modificarlo in qualsiasi momento dalle impostazioni dell'app</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Privacy policy</span>
+                    <span class="value"><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></span>
+                </div>
+            </div>
+        </div>
+        <div class="service-block">
+            <div class="service-header">
+                <span class="icon">📈</span>
+                <h4>Google Analytics for Firebase</h4>
+            </div>
+            <div class="service-body">
+                <div class="service-row">
+                    <span class="label">Scopo</span>
+                    <span class="value">Capire come viene usata l'app (schermate aperte, durata delle sessioni, versione installata) per migliorarla e misurare l'efficacia delle nostre campagne pubblicitarie. Attivo dalla versione 1.4.2</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Dati raccolti</span>
+                    <span class="value">Identificatori dell'installazione e, se acconsenti, ID pubblicità; modello del dispositivo, versione di Android, lingua, paese approssimativo; eventi di utilizzo dell'app. <b>Non</b> riceve i nomi dei tuoi prodotti, la lista della spesa o le note</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Consenso</span>
+                    <span class="value">Per gli utenti di SEE, Regno Unito e Svizzera l'archiviazione dei dati di analisi è disattivata finché non dai il consenso nel banner di Google UMP; puoi modificarlo in qualsiasi momento dalle impostazioni dell'app</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Conservazione</span>
+                    <span class="value">I dati di Analytics a livello di utente vengono conservati per 2 mesi e poi eliminati; restano solo statistiche aggregate</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Privacy policy</span>
+                    <span class="value"><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a> · <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></span>
+                </div>
+            </div>
+        </div>
+        <div class="service-block">
+            <div class="service-header">
+                <span class="icon">👨‍👩‍👧</span>
+                <h4>Google Firebase Authentication e Cloud Firestore (solo Famiglia)</h4>
+            </div>
+            <div class="service-body">
+                <div class="service-row">
+                    <span class="label">Scopo</span>
+                    <span class="value">Accesso con Google e condivisione di dispensa, lista della spesa e storico tra i membri della famiglia. Attivo dalla versione 1.5, solo se usi la Famiglia</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Dati</span>
+                    <span class="value">Quelli elencati nella sezione 2 sotto “Se usi la Famiglia”</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Dove</span>
+                    <span class="value">Database Cloud Firestore in Europa (multiregione eur3), gestito da Google come responsabile del trattamento</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Privacy policy</span>
+                    <span class="value"><a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></span>
+                </div>
+            </div>
+        </div>
+        <div class="service-block">
+            <div class="service-header">
+                <span class="icon">💳</span>
+                <h4>Google Play (acquisti e recensioni)</h4>
+            </div>
+            <div class="service-body">
+                <div class="service-row">
+                    <span class="label">Scopo</span>
+                    <span class="value">Gestire l'abbonamento Premium e mostrare la richiesta di recensione in-app</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Dati</span>
+                    <span class="value">Gestiti interamente da Google Play: non riceviamo dati di pagamento</span>
+                </div>
+                <div class="service-row">
+                    <span class="label">Privacy policy</span>
+                    <span class="value"><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">5</div>
+            <h2>Ricette, condivisione e traguardi</h2>
+        </div>
+        <ul class="clean">
+            <li><span class="dot"></span><span>Le ricette di “Cosa cucino oggi?” sono incluse nell'app: per suggerirle usiamo solo i nomi dei tuoi prodotti, sul dispositivo, senza inviarli a nessuno</span></li>
+            <li><span class="dot"></span><span>L'immagine “Il mio mese anti-spreco” viene creata sul telefono e viene condivisa <b>solo se lo scegli tu</b>, con l'app che selezioni nel menu di condivisione di Android</span></li>
+            <li><span class="dot"></span><span>Traguardi e statistiche vengono calcolati sul dispositivo</span></li>
+        </ul>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">6</div>
+            <h2>Pubblicità e consenso GDPR</h2>
+        </div>
+        <ul class="clean">
+            <li><span class="dot"></span><span>Al primo avvio gli utenti di SEE, Regno Unito e Svizzera vedono un banner per scegliere se accettare gli annunci personalizzati</span></li>
+            <li><span class="dot"></span><span>Se rifiuti, possono essere mostrati annunci non personalizzati</span></li>
+            <li><span class="dot"></span><span>La stessa scelta vale per Google Analytics for Firebase: senza consenso non vengono salvati dati di analisi sul dispositivo</span></li>
+            <li><span class="dot"></span><span>Puoi cambiare la scelta da Impostazioni → Gestisci il consenso agli annunci</span></li>
+            <li><span class="dot"></span><span>Con NoGoBad Premium non vengono mostrati annunci</span></li>
+        </ul>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">7</div>
+            <h2>Dati che NON condividiamo</h2>
+        </div>
+        <p>I tuoi prodotti, la lista della spesa e le statistiche non vengono mai venduti né condivisi con terze parti commerciali, servizi di analisi (Google Analytics compreso) o social network. Con la Famiglia li vedono solo i membri della tua famiglia.</p>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">8</div>
+            <h2>Conservazione, sicurezza e cancellazione</h2>
+        </div>
+        <ul class="clean">
+            <li><span class="dot"></span><span>I dati sono salvati in un database locale sul telefono; senza Famiglia non c'è sincronizzazione cloud</span></li>
+            <li><span class="dot"></span><span>Puoi eliminare i singoli prodotti in qualsiasi momento dall'app</span></li>
+            <li><span class="dot"></span><span>Disinstallando l'app (o cancellandone i dati dalle impostazioni di Android) i dati sul telefono vengono eliminati definitivamente</span></li>
+            <li><span class="dot"></span><span>Con la Famiglia, i dati condivisi restano su Firebase finché la famiglia esiste: sciogliendola li cancelli dal server; uscendo dalla famiglia restano agli altri membri</span></li>
+            <li><span class="dot"></span><span>Le comunicazioni con Firebase sono cifrate e le regole di sicurezza permettono di leggere i dati di una famiglia solo ai suoi membri</span></li>
+        </ul>
+    </div>
+    <div class="section" id="elimina-account">
+        <div class="section-header">
+            <div class="section-num">9</div>
+            <h2>Eliminare l'account NoGoBad</h2>
+        </div>
+        <p>L'account serve solo per la Famiglia. Puoi eliminarlo, insieme ai dati salvati online, in due modi:</p>
+        <ul class="clean">
+            <li><span class="dot"></span><span><b>Dall'app:</b> Impostazioni → Famiglia → <b>Elimina account</b>, poi conferma scegliendo di nuovo il tuo account Google</span></li>
+            <li><span class="dot"></span><span><b>Senza l'app:</b> scrivi a <a href="mailto:grino346@gmail.com?subject=Elimina%20account%20NoGoBad">grino346@gmail.com</a> con oggetto “Elimina account NoGoBad” dall'indirizzo Google con cui hai fatto l'accesso. Eliminiamo l'account e i dati entro 30 giorni e ti rispondiamo quando è fatto</span></li>
+        </ul>
+        <p><b>Cosa viene cancellato subito e definitivamente:</b> l'account (email, nome, foto del profilo, identificativo) e il tuo profilo. Se hai creato la famiglia, vengono cancellati anche la famiglia e tutti i dati condivisi (prodotti, lista della spesa, storico): gli altri membri tengono la propria copia sul loro telefono. Se sei un membro, esci dalla famiglia e il tuo nome viene tolto dalle voci della spesa che hai aggiunto.</p>
+        <p><b>Cosa resta:</b> i prodotti sul tuo telefono (puoi continuare a usare l'app senza account o cancellarli disinstallandola); i prodotti che hai aggiunto a una famiglia di cui non sei il proprietario, che appartengono alla famiglia; i codici di invito già creati, che scadono da soli entro 48 ore. Non conserviamo copie di backup. L'abbonamento Google Play non si annulla da solo: per annullarlo apri Play Store → Pagamenti e abbonamenti. I dati di Google Analytics non sono collegati all'account e vengono eliminati dopo 2 mesi.</p>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">10</div>
+            <h2>Minori</h2>
+        </div>
+        <p>L'app non è destinata a bambini sotto i 13 anni e non raccoglie consapevolmente dati di minori.</p>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">11</div>
+            <h2>I tuoi diritti (GDPR)</h2>
+        </div>
+        <p>Hai diritto di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione. Poiché i dati restano per lo più sul tuo dispositivo puoi esercitare la maggior parte di questi diritti direttamente dall'app; per i dati della Famiglia puoi anche <a href="#elimina-account">eliminare l'account</a>. Per qualsiasi richiesta scrivi a <a href="mailto:grino346@gmail.com">grino346@gmail.com</a>. Puoi anche presentare reclamo al Garante per la protezione dei dati personali (garanteprivacy.it).</p>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">12</div>
+            <h2>Modifiche</h2>
+        </div>
+        <p>Aggiorneremo questa informativa quando aggiungeremo funzioni o cambieranno le norme. La data in cima alla pagina indica l'ultimo aggiornamento.</p>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">13</div>
+            <h2>Contatti</h2>
+        </div>
+        <div class="contact-box">
+            <div class="contact-item">👤 Sviluppatore: G.R. — Italia</div>
+            <div class="contact-item">📧 Email: <a href="mailto:grino346@gmail.com">grino346@gmail.com</a></div>
+            <div class="contact-item">📱 App: <a href="https://play.google.com/store/apps/details?id=com.youraccount.expirytracker" target="_blank">NoGoBad – Scadenze e Spesa</a></div>
+        </div>
+    </div>
+
+    <div class="warning">🇬🇧 English version</div>
+
+    <div class="tldr" id="en">
+        <strong>🇬🇧 English version — Summary</strong>
+        <p><b>NoGoBad</b> (formerly “Expiry Tracker”) is an app developed by <b>G.R.</b>, an independent developer based in Italy. Your products and preferences stay on your phone and the app works without an account. Only if you choose <b>Family</b> (from version 1.5) do you sign in with Google, and your shared pantry, shopping list and history are stored on Google Firebase in Europe; you can <a href="#delete-account">delete your account</a> at any time. We use Google AdMob for ads, Google Analytics for Firebase for usage statistics (both with consent for European users) and Google Play for purchases.</p>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">1</div>
+            <h2>Who we are</h2>
+        </div>
+        <p>This policy applies to the Android app <b>NoGoBad – Food Expiry &amp; Lists</b> (application ID <code>com.youraccount.expirytracker</code>) on Google Play: <a href="https://play.google.com/store/apps/details?id=com.youraccount.expirytracker" target="_blank">NoGoBad – Food Expiry &amp; Lists</a>. The app was previously called “Expiry Tracker”.</p>
+        <ul class="clean">
+            <li><span class="dot"></span><span><b>Developer and data controller:</b> G.R., independent developer — Italy</span></li>
+            <li><span class="dot"></span><span><b>Contact:</b> <a href="mailto:grino346@gmail.com">grino346@gmail.com</a></span></li>
+        </ul>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">2</div>
+            <h2>Data we handle and where it stays</h2>
+        </div>
+        <p>If you don't use Family, all data below is stored <b>only on your device</b> and is never sent to the developer's servers.</p>
+        <ul class="clean">
+            <li><span class="dot"></span><span>Products: names, expiry dates, categories, notes and images</span></li>
+            <li><span class="dot"></span><span>Shopping list items</span></li>
+            <li><span class="dot"></span><span>Statistics and achievements: products used up or thrown away, recipes cooked, achievements unlocked</span></li>
+            <li><span class="dot"></span><span>Preferences: language, theme, notification days and time</span></li>
+            <li><span class="dot"></span><span>Counters: daily scans (for the free limit) and dates read with the camera</span></li>
+        </ul>
+        <p><b>If you use Family (optional, from version 1.5)</b>, you sign in with your Google account and the following is stored on Google Firebase (servers in Europe): your email address, Google profile name and photo and an account identifier (Firebase Authentication); the family name, member identifiers, Family Premium status and invite codes (valid for 48 hours); shared products (name, expiry date, category, notes, image link), the shopping list with the <b>first name</b> of whoever added each item, and the history of products used up or thrown away. Only members of your family can see this data; they see your first name next to the shopping items you add, not your email or photo.</p>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">3</div>
+            <h2>Permissions</h2>
+        </div>
+        <ul class="clean">
+            <li><span class="dot"></span><span><b>Camera</b>: to scan barcodes and read the expiry date printed on packages. Images are analysed on the device and are never stored or uploaded</span></li>
+            <li><span class="dot"></span><span><b>Notifications</b> and <b>exact alarms</b>: for expiry reminders at the time you choose, generated locally</span></li>
+            <li><span class="dot"></span><span><b>Internet</b>: to look up product names from barcodes, for ads, for in-app purchases and, if you use it, to sync Family</span></li>
+        </ul>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">4</div>
+            <h2>Third-party services</h2>
+        </div>
+        <ul class="clean">
+            <li><span class="dot"></span><span><b>Open Food Facts</b> and <b>OpenGTIN</b>: receive only the barcode, to return the product name and image</span></li>
+            <li><span class="dot"></span><span><b>Google ML Kit (Google Play Services)</b>: barcode and text recognition run on the device; Google may receive technical and diagnostic data about the library and the text-recognition model is downloaded through Google Play Services — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></span></li>
+            <li><span class="dot"></span><span><b>Google AdMob</b>: shows ads to free users; may process the advertising ID, IP address and ad interaction data according to your consent — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></span></li>
+            <li><span class="dot"></span><span><b>Google Analytics for Firebase</b> (from version 1.4.2): usage statistics (screens viewed, session length, app version) to improve the app and measure our ad campaigns; processes installation identifiers, the advertising ID if you consent, device model, Android version, language, approximate country and app usage events. It never receives your product names, shopping list or notes. For users in the EEA, UK and Switzerland analytics storage stays off until you consent; user-level data is kept for 2 months, then only aggregated statistics remain — <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></span></li>
+            <li><span class="dot"></span><span><b>Google Firebase Authentication and Cloud Firestore</b> (Family only, from version 1.5): Google sign-in and sharing between family members; data stored in Europe (eur3 multi-region), with Google acting as data processor — <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></span></li>
+            <li><span class="dot"></span><span><b>Google Play</b>: handles the Premium subscription and the in-app review prompt; we never receive payment data — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></span></li>
+        </ul>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">5</div>
+            <h2>Recipes, sharing and achievements</h2>
+        </div>
+        <ul class="clean">
+            <li><span class="dot"></span><span>Recipes in “What should I cook today?” are built into the app; your product names are matched on the device and never sent anywhere</span></li>
+            <li><span class="dot"></span><span>The “My zero-waste month” image is created on the phone and is shared <b>only if you choose to</b>, with the app you pick in Android's share menu</span></li>
+            <li><span class="dot"></span><span>Achievements and statistics are calculated on the device</span></li>
+        </ul>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">6</div>
+            <h2>Advertising and GDPR consent</h2>
+        </div>
+        <ul class="clean">
+            <li><span class="dot"></span><span>Users in the EEA, UK and Switzerland are asked for consent (Google UMP) on first launch and can change it any time from Settings → Manage ad consent; the same choice applies to Google Analytics for Firebase</span></li>
+            <li><span class="dot"></span><span>If you decline, non-personalised ads may be shown</span></li>
+            <li><span class="dot"></span><span>NoGoBad Premium removes all ads</span></li>
+        </ul>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">7</div>
+            <h2>Retention, security and deletion</h2>
+        </div>
+        <ul class="clean">
+            <li><span class="dot"></span><span>Data is kept in a local database on your phone; without Family there is no cloud sync</span></li>
+            <li><span class="dot"></span><span>You can delete any product at any time in the app</span></li>
+            <li><span class="dot"></span><span>Uninstalling the app (or clearing its data in Android settings) permanently deletes the data on your phone</span></li>
+            <li><span class="dot"></span><span>With Family, shared data stays on Firebase while the family exists: dissolving the family deletes it from the server; if you leave, it stays with the other members</span></li>
+            <li><span class="dot"></span><span>Traffic to Firebase is encrypted and security rules only let members read their family's data</span></li>
+        </ul>
+    </div>
+    <div class="section" id="delete-account">
+        <div class="section-header">
+            <div class="section-num">8</div>
+            <h2>Deleting your NoGoBad account</h2>
+        </div>
+        <p>The account is only used for Family. You can delete it, together with the data stored online, in two ways:</p>
+        <ul class="clean">
+            <li><span class="dot"></span><span><b>In the app:</b> Settings → Family → <b>Delete account</b>, then confirm by choosing your Google account again</span></li>
+            <li><span class="dot"></span><span><b>Without the app:</b> email <a href="mailto:grino346@gmail.com?subject=Delete%20NoGoBad%20account">grino346@gmail.com</a> with the subject “Delete NoGoBad account” from the Google address you signed in with. We delete the account and data within 30 days and reply when it's done</span></li>
+        </ul>
+        <p><b>Deleted immediately and permanently:</b> your account (email, name, profile photo, identifier) and your profile. If you created the family, the family and all shared data (products, shopping list, history) are deleted too; the other members keep their own copy on their phones. If you are a member, you leave the family and your name is removed from the shopping items you added.</p>
+        <p><b>What remains:</b> the products on your phone (you can keep using the app without an account, or delete them by uninstalling it); products you added to a family you don't own, which belong to that family; invite codes already created, which expire on their own within 48 hours. We keep no backups. Your Google Play subscription is not cancelled automatically: cancel it in Play Store → Payments &amp; subscriptions. Google Analytics data is not linked to the account and is deleted after 2 months.</p>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">9</div>
+            <h2>Children</h2>
+        </div>
+        <p>The app is not directed to children under 13 and does not knowingly collect data from children.</p>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">10</div>
+            <h2>Your rights</h2>
+        </div>
+        <p>You have the right to access, rectify, erase, restrict, port and object. As your data mostly stays on your device, you can exercise most rights directly in the app; for Family data you can also <a href="#delete-account">delete your account</a>. For any request write to <a href="mailto:grino346@gmail.com">grino346@gmail.com</a>. You may also lodge a complaint with your data protection authority.</p>
+    </div>
+    <div class="section">
+        <div class="section-header">
+            <div class="section-num">11</div>
+            <h2>Contact</h2>
+        </div>
+        <div class="contact-box">
+            <div class="contact-item">👤 Developer: G.R. — Italy</div>
+            <div class="contact-item">📧 Email: <a href="mailto:grino346@gmail.com">grino346@gmail.com</a></div>
+            <div class="contact-item">📱 App: <a href="https://play.google.com/store/apps/details?id=com.youraccount.expirytracker" target="_blank">NoGoBad – Food Expiry &amp; Lists</a></div>
+        </div>
+    </div>
+
+</div>
+<footer>
+    <p>© 2026 G.R. · NoGoBad (com.youraccount.expirytracker) · Tutti i diritti riservati</p>
+    <p style="margin-top:8px;">GDPR · Codice Privacy italiano · Google Play Developer Policy</p>
+</footer>
+</body>
+</html>
