@@ -368,7 +368,7 @@
     <h1>Privacy Policy</h1>
     <p class="subtitle">NoGoBad – Scadenze e Spesa · di G.R.</p>
     <div class="meta">
-        <span class="badge">📅 Aggiornata: 4 dicembre 2026</span>
+        <span class="badge">📅 Aggiornata: 8 dicembre 2026</span>
         <span class="badge">📱 App versione 1.3.0 e successive</span>
         <span class="badge">🇪🇺 GDPR</span>
         <span class="badge"><a href="#en" style="color:inherit;text-decoration:none">🇬🇧 English below</a></span>
@@ -430,6 +430,7 @@
         <ul class="clean">
             <li><span class="dot"></span><span><b>Account:</b> indirizzo email, nome e foto del profilo Google e un identificativo dell'account (Firebase Authentication)</span></li>
             <li><span class="dot"></span><span><b>Famiglia:</b> nome della famiglia, identificativi dei membri, stato dell'abbonamento Premium Famiglia e codici di invito (validi 48 ore)</span></li>
+            <li><span class="dot"></span><span><b>Abbonamento (dalla versione 1.5.2):</b> il codice dell'acquisto Premium Famiglia fornito da Google Play, con stato e scadenza. Lo usiamo solo per verificare l'abbonamento direttamente con Google Play e aggiornare la famiglia ai rinnovi e alle scadenze; non contiene dati di pagamento</span></li>
             <li><span class="dot"></span><span><b>Dati condivisi:</b> prodotti (nome, scadenza, categoria, note, link all'immagine), lista della spesa con il <b>nome</b> di chi ha aggiunto ogni voce, storico dei prodotti consumati o buttati</span></li>
         </ul>
         <p>Questi dati li vedono solo i membri della tua famiglia. Le foto del profilo e le email non vengono mostrate agli altri membri: vedono solo il tuo nome accanto alle voci della spesa che aggiungi.</p>
@@ -616,7 +617,7 @@
                 </div>
                 <div class="service-row">
                     <span class="label">Dati</span>
-                    <span class="value">Gestiti interamente da Google Play: non riceviamo dati di pagamento</span>
+                    <span class="value">Pagamenti gestiti interamente da Google Play: non riceviamo dati di pagamento. Per Premium Famiglia il nostro server chiede a Google Play stato e scadenza dell'abbonamento</span>
                 </div>
                 <div class="service-row">
                     <span class="label">Privacy policy</span>
@@ -745,7 +746,7 @@
             <li><span class="dot"></span><span>Preferences: language, theme, notification days and time</span></li>
             <li><span class="dot"></span><span>Counters: daily scans (for the free limit) and dates read with the camera</span></li>
         </ul>
-        <p><b>If you use Family (optional, from version 1.5)</b>, you sign in with your Google account and the following is stored on Google Firebase (servers in Europe): your email address, Google profile name and photo and an account identifier (Firebase Authentication); the family name, member identifiers, Family Premium status and invite codes (valid for 48 hours); shared products (name, expiry date, category, notes, image link), the shopping list with the <b>first name</b> of whoever added each item, and the history of products used up or thrown away. Only members of your family can see this data; they see your first name next to the shopping items you add, not your email or photo.</p>
+        <p><b>If you use Family (optional, from version 1.5)</b>, you sign in with your Google account and the following is stored on Google Firebase (servers in Europe): your email address, Google profile name and photo and an account identifier (Firebase Authentication); the family name, member identifiers, Family Premium status and invite codes (valid for 48 hours); from version 1.5.2, the Google Play purchase token of the Family Premium subscription with its status and expiry, used only to check the subscription directly with Google Play and update the family on renewals and expiry (it contains no payment details); shared products (name, expiry date, category, notes, image link), the shopping list with the <b>first name</b> of whoever added each item, and the history of products used up or thrown away. Only members of your family can see this data; they see your first name next to the shopping items you add, not your email or photo.</p>
     </div>
     <div class="section">
         <div class="section-header">
@@ -769,7 +770,7 @@
             <li><span class="dot"></span><span><b>Google AdMob</b>: shows ads to free users; may process the advertising ID, IP address, ad interaction data and diagnostic data (app and SDK performance, such as launch time and crashes) according to your consent — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></span></li>
             <li><span class="dot"></span><span><b>Google Analytics for Firebase</b> (from version 1.4.2): usage statistics (screens viewed, session length, app version) to improve the app and measure our ad campaigns; processes installation identifiers, the advertising ID if you consent, device model, Android version, language, approximate country, app usage events and in-app purchase and subscription events (product and price, no payment details). It never receives your product names, shopping list or notes. For users in the EEA, UK and Switzerland analytics storage stays off until you consent; user-level data is kept for 2 months, then only aggregated statistics remain — <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></span></li>
             <li><span class="dot"></span><span><b>Google Firebase Authentication and Cloud Firestore</b> (Family only, from version 1.5): Google sign-in and sharing between family members; data stored in Europe (eur3 multi-region), with Google acting as data processor — <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></span></li>
-            <li><span class="dot"></span><span><b>Google Play</b>: handles the Premium subscription and the in-app review prompt; we never receive payment data — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></span></li>
+            <li><span class="dot"></span><span><b>Google Play</b>: handles the Premium subscription and the in-app review prompt; we never receive payment data. For Family Premium our server asks Google Play for the subscription status and expiry — <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></span></li>
         </ul>
     </div>
     <div class="section">
